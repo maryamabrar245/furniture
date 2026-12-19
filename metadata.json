@@ -1,0 +1,6 @@
+{
+  "name": "MAISONÉ — Architectural Furniture & Objects",
+  "description": "Minimalist luxury furniture and interior objects house featuring sculptural seating, solid stone tables, alabaster lighting, interactive 3D studio views, and AI spatial curation.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
